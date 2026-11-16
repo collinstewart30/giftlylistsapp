@@ -1,6 +1,6 @@
 ---
-title: "What to Put on a Wishlist: 75+ Ideas for Every Occasion, Budget, and Personality"
-description: "Staring at a blank wishlist is harder than it sounds. Here are 75+ wishlist ideas organized by category, price point, and personality — plus how to build a list people actually enjoy shopping from."
+title: "Wishlist Ideas: 100+ Things to Put on a Wishlist (By Category and Budget)"
+description: "Stuck staring at a blank wishlist? Here are 100+ wishlist ideas organized by category, price point, and personality — plus how to build a list people actually enjoy shopping from."
 pubDate: 2026-09-15
 tags: ["gift guides", "wishlist ideas", "how to"]
 heroImage: /images/blog/what-to-put-on-a-wishlist/heroimage.webp
@@ -8,31 +8,55 @@ heroImage: /images/blog/what-to-put-on-a-wishlist/heroimage.webp
 
 I once spent forty-five minutes staring at a blank wishlist. Forty-five minutes. My wife had asked me to put together a list of things I wanted for my birthday, and I sat there with my phone in my hand, cursor blinking, completely paralyzed. I could think of things I needed — new socks, a replacement phone charger, a car wash — but those felt too boring to ask for. I could think of things I wanted — a new guitar, a weekend away, a fancy espresso machine — but those felt too extravagant. So I wrote nothing, closed the app, and told her "I don't really need anything." She sighed. I sighed. Nobody won.
 
-What I've learned since then is that most people aren't bad at making wishlists. They've just never been taught how. We're conditioned to think that asking for specific gifts is demanding, so we default to vague non-answers that leave our loved ones floundering. But a good wishlist isn't a demand. It's a map. It's a way of saying, "Here are the things that would genuinely make me happy, at a range of price points, so you can choose what works for you." That's not greedy. That's helpful.
+What I've learned since is that most people aren't bad at making wishlists. They've just never been taught how. We're conditioned to think that asking for specific gifts is demanding, so we default to vague non-answers that leave our loved ones floundering. But a good wishlist isn't a demand. It's a map. It's a way of saying, "Here are the things that would genuinely make me happy, at a range of price points, so you can choose what works for you." That's not greedy. That's helpful.
 
-So I want to do something practical today. I've compiled a list of over 75 wishlist ideas, organized by category and price point, along with some guidance on how to build a list that people actually enjoy shopping from. Whether you're making a list for yourself, helping a kid build one, or trying to inspire someone who claims they "don't want anything," this should give you plenty to work with.
+This post is 100+ specific wishlist ideas organized by category and price point, plus a framework for building a list that people actually enjoy shopping from. Whether you're making a list for yourself, helping a kid build one, or trying to inspire someone who claims they "don't want anything," there's something here for you.
+
+## Quick Picks: If You Only Read One Section
+
+If you want ideas fast, here are fifteen that work for almost anyone, at almost any budget.
+
+| Category    | Idea                               | Price     |
+| ----------- | ---------------------------------- | --------- |
+| Everyday    | Wool socks, thick and cozy         | $15–$25   |
+| Everyday    | A really good water bottle         | $20–$40   |
+| Kitchen     | A cast iron skillet, 10-inch       | $25–$40   |
+| Kitchen     | A pour-over coffee setup           | $40–$80   |
+| Home        | Linen sheets or a duvet cover      | $80–$200  |
+| Home        | A really good pillow               | $50–$100  |
+| Reading     | A Kindle or e-reader               | $100–$150 |
+| Reading     | A book you've been meaning to read | $15–$30   |
+| Tech        | A portable charger                 | $25–$50   |
+| Tech        | A pair of good headphones          | $80–$300  |
+| Experience  | A cooking class                    | $50–$150  |
+| Experience  | A contribution toward a trip       | Any       |
+| Sentimental | A photo book of the year           | $30–$60   |
+| Sentimental | A framed print by a local artist   | $40–$150  |
+| Self-care   | A really good candle               | $20–$50   |
+
+For the full hundred, keep reading.
 
 ## Why Most Wishlists Fail
 
-Before we get to the ideas, let's talk about what makes a wishlist fail. I've seen dozens of wishlists in my years of coordinating gifts, and the bad ones tend to share a few traits.
+Before the ideas, the diagnosis. I've seen dozens of wishlists in my years of coordinating gifts, and the bad ones share the same five traits.
 
-**They're too vague.** "Something for the kitchen" doesn't help anyone. "A cast iron skillet, 10-inch, pre-seasoned" does. The more specific you are, the more confident your givers feel.
+**They're too vague.** "Something for the kitchen" doesn't help anyone. "A 10-inch cast iron skillet, pre-seasoned" does. The more specific you are, the more confident your givers feel — and the more likely the gift is to actually land.
 
-**They're all one price point.** If everything on your list costs $200, anyone on a tight budget feels excluded. A good list has items at $10, $50, $100, and beyond.
+**They're all one price point.** If everything on your list costs $200, anyone on a tight budget feels excluded. A good list has items at $10, $50, $100, and beyond, so that every giver can participate at whatever level feels comfortable.
 
-**They're all the same category.** A list that's entirely books, or entirely gadgets, or entirely clothes, doesn't give people much choice. Variety makes shopping more fun.
+**They're all the same category.** A list that's entirely books, or entirely gadgets, or entirely clothes, doesn't give people much choice. Variety makes shopping more fun and produces a more interesting gift haul.
 
-**They skip the sentimental.** The best gift is often the one that says "I was paying attention to who you are," not "I bought you the thing you asked for." Include a few items that have emotional weight — a photo book, a handwritten recipe collection, a framed print by an artist you love.
+**They skip the sentimental.** The best gift is often the one that says "I was paying attention to who you are," not "I bought you the thing you asked for." Include a few items that carry emotional weight — a photo book, a handwritten recipe collection, a framed print by an artist you love.
 
-**They don't get updated.** A wishlist that hasn't changed in three years is a wishlist nobody checks. Refresh it regularly. Add new things. Remove things you've bought yourself.
+**They don't get updated.** A wishlist that hasn't changed in three years is a wishlist nobody checks. Refresh it regularly. Add new things. Remove things you've bought yourself. A living list is a useful list.
 
-Now, with that out of the way, here are the ideas.
+Now, the ideas.
 
-## Practical & Everyday (Under $25)
+## Practical & Everyday Wishlist Ideas (Under $25)
 
 These are the small, useful things that make daily life a little nicer. They're often the first items to get claimed because they're affordable and universally appreciated.
 
-1. A high-quality water bottle (insulated, leak-proof, the kind that actually keeps ice for 24 hours)
+1. A high-quality water bottle — insulated, leak-proof, the kind that actually keeps ice for 24 hours
 2. Wool socks — the thick, cozy kind that makes winter bearable
 3. A phone stand for your desk or nightstand
 4. A set of nice pens — not the office-supply kind, the ones that make signing a card feel fancy
@@ -43,7 +67,7 @@ These are the small, useful things that make daily life a little nicer. They're 
 9. A rechargeable hand warmer for winter commutes
 10. A quality notebook — hardcover, fountain-pen-friendly paper
 
-## Home & Kitchen ($25–$75)
+## Home & Kitchen Wishlist Ideas ($25–$75)
 
 This is where things get fun. These items are practical but also genuinely enjoyable to use.
 
@@ -63,7 +87,7 @@ This is where things get fun. These items are practical but also genuinely enjoy
 24. A bread maker, if you've been meaning to try baking
 25. A countertop compost bin — small, clean, surprisingly useful
 
-## Tech & Gadgets ($25–$200)
+## Tech & Gadgets Wishlist Ideas ($25–$200)
 
 These are the things people want but rarely buy for themselves, because they feel like splurges.
 
@@ -83,7 +107,7 @@ These are the things people want but rarely buy for themselves, because they fee
 39. A noise machine for better sleep
 40. A ring light for video calls or content creation
 
-## Books & Media ($10–$50)
+## Books & Media Wishlist Ideas ($10–$50)
 
 Books are the easiest gift to give well, because the right one says "I know you."
 
@@ -98,9 +122,9 @@ Books are the easiest gift to give well, because the right one says "I know you.
 49. A book about a hobby you're into
 50. A children's book you loved as a kid — for nostalgia or for a future child
 
-## Experiences & Contributions ($25–$500+)
+## Experiences & Contributions Wishlist Ideas ($25–$500+)
 
-This is where the hidden-reservation model really shines, because it lets multiple people chip in on something meaningful. I've written extensively about [experience gifts](/blog/experience-gift-surprise/), and they're often the most memorable gifts of all.
+This is where the hidden-reservation model really shines, because it lets multiple people chip in on something meaningful. I've written about [experience gifts](/blog/experience-gift-surprise/) extensively, and they're often the most memorable gifts of all.
 
 51. A contribution toward a trip — a weekend away, a longer vacation, a dream destination
 52. A cooking class — Italian, Thai, sushi, pastry
@@ -118,7 +142,7 @@ This is where the hidden-reservation model really shines, because it lets multip
 64. A subscription box — coffee, wine, cheese, books, plants
 65. A contribution toward a big purchase — a new laptop, a piece of furniture, a bike
 
-## Hobbies & Crafts ($20–$100)
+## Hobbies & Crafts Wishlist Ideas ($20–$100)
 
 If you have a hobby, put it on the list. People love giving gifts that support your passions.
 
@@ -133,7 +157,7 @@ If you have a hobby, put it on the list. People love giving gifts that support y
 74. A model kit — car, plane, ship, whatever you're into
 75. A leatherworking starter kit
 
-## Self-Care & Comfort ($15–$75)
+## Self-Care & Comfort Wishlist Ideas ($15–$75)
 
 These are the gifts that say "I want you to feel good."
 
@@ -148,7 +172,7 @@ These are the gifts that say "I want you to feel good."
 84. A set of silk pillowcases
 85. A heated blanket or a foot warmer
 
-## Sentimental & Personalized ($20–$100)
+## Sentimental & Personalized Wishlist Ideas ($20–$100)
 
 These are the items that carry emotional weight. They're not always the first things people think to put on a list, but they're often the ones that mean the most.
 
@@ -163,9 +187,9 @@ These are the items that carry emotional weight. They're not always the first th
 94. A quilt or blanket made by someone in your family
 95. A scrapbook of memories from a specific period
 
-## Kids & Family ($10–$100)
+## Kids & Family Wishlist Ideas ($10–$100)
 
-If you're making a list for a child — or helping them make one — these are the categories that tend to work best. I've written more about this in [kids' birthday gift surprises](/blog/kids-birthday-gift-surprise/).
+If you're making a list for a child — or helping them make one — these are the categories that tend to work best. I've written more about this in [kids' birthday gift surprises](/blog/kids-birthday-gift-surprise/) and my [Christmas wishlist ideas for kids](/blog/christmas-wishlist-for-kids/).
 
 96. A specific Lego set
 97. A board game for family game night
@@ -178,9 +202,9 @@ If you're making a list for a child — or helping them make one — these are t
 104.  A science experiment kit
 105.  A gift card to a local ice cream shop
 
-## Gift Cards & Contributions ($25–$500+)
+## Gift Cards & Contributions Wishlist Ideas ($25–$500+)
 
-Some people think gift cards are impersonal. I disagree. A gift card to a store someone actually shops at, or a contribution toward something they're saving for, is a genuinely thoughtful gift. It says, "I trust you to choose what you want."
+Some people think gift cards are impersonal. I disagree. A gift card to a store someone actually shops at, or a contribution toward something they're saving for, is a genuinely thoughtful gift. It says, "I trust you to choose what you want." My post on [whether gift cards are lazy](/blog/are-gift-cards-lazy/) covers the nuance.
 
 106. A gift card to a bookstore
 107. A gift card to a coffee shop they love
@@ -203,17 +227,43 @@ Now that you have ideas, here's how to turn them into a list that works.
 
 **Include a mix of "need" and "want."** Some people want to give you something practical. Others want to give you something fun. Give them both options.
 
-**Update it regularly.** A wishlist that's a year old is a wishlist nobody checks. Add new things as you discover them. Remove things you've bought yourself. A living list is a list that gets used.
+**Update it regularly.** A wishlist that's a year old is a wishlist nobody checks. Add new things as you discover them. Remove things you've bought yourself.
 
-**Use a platform with hidden reservations.** This is the part that makes the whole system work. If you're using Giftly Lists, your givers can see what's been claimed, but you can't. That means you can share your list widely without spoiling your own surprises. I've written about [how to share a wishlist without feeling greedy](/blog/share-wishlist-without-greed/), and the short version is: hidden reservations change everything. You get the coordination benefits without the spoiler problem.
+**Use a platform with hidden reservations.** This is the part that makes the whole system work. If you're using Giftly Lists, your givers can see what's been claimed, but you can't. That means you can share your list widely without spoiling your own surprises. I've written about [sharing a wishlist without feeling greedy](/blog/share-wishlist-without-greed/), and the short version is: hidden reservations change everything.
 
 **Share it clearly and warmly.** When you send your list to someone, include a note that explains the hidden-reservation feature. Something like: "Here's my wishlist for my birthday. The cool part: you can see what's been claimed, but I can't see any of it — so I'll still be surprised. Use it if you'd like, no pressure at all."
 
 ## A Note on Making Lists for Other People
 
-If you're making a wishlist for someone else — a spouse, a child, a parent who won't make their own — the process is slightly different. You'll need to do a little reconnaissance. Talk to the people who know them best. Pay attention to what they mention wanting. Look at what they already own and love. Then build a list that reflects their actual tastes, not your assumptions.
+If you're making a wishlist for someone else — a spouse, a child, a parent who won't make their own — the process is slightly different. You'll need to do a little reconnaissance. Talk to the people who know them best. Pay attention to what they mention wanting. Look at what they already own and love. Then build a list that reflects their actual tastes, not your assumptions. My post on [how to make a wishlist for someone else](/blog/how-to-make-a-wishlist-for-someone-else/) covers the full method.
 
-If you're making a list for a child, involve them. Ask them what they'd love. Help them categorize. The process of making a list is itself a fun activity, and it teaches them to think about what they want and why. Plus, they'll be more invested in the list if they helped make it.
+If you're making a list for a child, involve them. Ask them what they'd love. Help them categorize. The process of making a list is itself a fun activity, and it teaches them to think about what they want and why.
+
+## FAQ: Wishlist Ideas
+
+**What should I put on my wishlist?**
+Start with a mix. Include a few practical items under $25, a few things in the $25–$75 range, one or two bigger items, and at least one sentimental item. Aim for 15–25 total so givers have real choice.
+
+**How many items should be on a wishlist?**
+15–25 is ideal for most people. Enough that givers have options, not so many that the list becomes overwhelming. If you have a large extended family, more is fine. If it's just a partner and one or two relatives, fewer is better.
+
+**What's a good wishlist idea for someone who has everything?**
+A consumable (good coffee, a nice candle, a set of tea), an experience (a class, a concert, a weekend away), or a contribution toward something they're saving for. My post on [hard-to-shop-for gift ideas](/blog/hard-to-shop-for-gift-ideas/) has the full playbook.
+
+**What are cute wishlist ideas?**
+Sentimental items tend to be the "cutest" — a photo book, a custom illustration, a handwritten recipe collection, a star map of a meaningful date, a letter from a loved one. They cost less than most people expect and mean more.
+
+**What should a teenager put on a wishlist?**
+A specific hoodie from a brand they follow, a pair of platform sneakers, a specific skincare product, a phone case, wireless earbuds, a drawing tablet, a vinyl record. My post on [teen wishlist ideas](/blog/teen-wishlist-ideas/) has 50+ organized by category and budget.
+
+**What should a kid put on a Christmas wishlist?**
+A specific Lego set, a board game, a craft kit, a chapter book series, a kids' camera, a science kit. My post on [Christmas wishlists for kids](/blog/christmas-wishlist-for-kids/) has 100+ ideas by age.
+
+**Should I include prices on my wishlist?**
+Rough price tiers are helpful. Exact prices aren't necessary and can feel transactional. A simple "under $25," "$25–$50," "$50+" structure gives givers useful context without turning the list into a bill.
+
+**What if I don't want anything?**
+List experiences, contributions, and consumables instead of objects. A contribution toward a trip, a spa day, a nice meal — these are gifts that don't clutter. My post on [how to ask for no gifts](/blog/how-to-ask-for-no-gifts/) has the scripts if you need to have that conversation.
 
 ## The Bottom Line
 
