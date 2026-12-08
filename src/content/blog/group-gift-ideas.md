@@ -228,7 +228,7 @@ A travel fund, a photo book with contributions from everyone, a custom illustrat
 A honeymoon experience, a piece of art from a local artist, a contribution toward a down payment, a custom piece of furniture, or a photography package upgrade. My [wedding gift guide](/blog/wedding-gift-surprise/) covers the coordination.
 
 **What's a good group gift for a baby shower?**
-A high-end stroller, a car seat, a crib, a meal delivery subscription, a house cleaning service, a night nurse contribution, or a newborn photo session. My [baby shower guide](/blog/baby-shower-gift-surprise-gift-list/) covers the logistics.
+A high-end stroller, a car seat, a crib, a meal delivery subscription, a house cleaning service, a night nurse contribution, or a newborn photo session. My [baby shower guide](/blog/baby-shower-surprise-gift-list/) covers the logistics.
 
 **What's a good group gift for a retirement?**
 A trip, a piece of art, a hobby starter kit, a book of notes, a contribution toward a significant purchase, or a membership to a cultural institution. My [retirement gift guide](/blog/retirement-gift-surprise/) covers the coordination.

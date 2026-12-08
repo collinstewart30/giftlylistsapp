@@ -192,7 +192,7 @@ Here's the thing nobody wants to admit about Thanksgiving potlucks: the host end
 
 Somebody starts a shared doc. Someone else says "I'll bring dessert" and doesn't specify what. A third person assumes someone else is bringing rolls and brings nothing. By the time the meal arrives, you have four kinds of dessert, no cranberry sauce, and the host has spent forty-five minutes on the phone trying to figure out who's bringing what.
 
-The fix is a shared list with reservations — the same mechanism I've written about for [group gifts](/blog/group-gift-coordination-guide/), [Christmas exchanges](/blog/christmas-gift-exchange-surprise/), and [family gift exchanges](/blog/family-gift-exchange/). The host creates a list of what's needed. Guests claim items. Everyone can see what's been claimed, so nobody duplicates. And the host doesn't have to manage anything.
+The fix is a shared list with reservations — the same mechanism I've written about for [group gifts](/blog/group-gift-coordination-guide/), [Christmas exchanges](/blog/christmas-gift-exchange-ideas/), and [family gift exchanges](/blog/family-gift-exchange/). The host creates a list of what's needed. Guests claim items. Everyone can see what's been claimed, so nobody duplicates. And the host doesn't have to manage anything.
 
 I've written about the mechanics in detail in [how to keep gifts a surprise](/blog/how-to-keep-gifts-a-surprise/), but the short version is: the list is shared, the reservations are visible to guests, and the host sees only what's still needed. Which means the host can stop being a project manager on Thanksgiving morning and start being a person who's cooking a turkey.
 
