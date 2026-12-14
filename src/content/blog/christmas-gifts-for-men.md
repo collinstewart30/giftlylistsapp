@@ -1,222 +1,203 @@
 ---
 title: "Christmas Gifts for Men: 100+ Ideas for Husbands, Dads, Boyfriends, and Brothers"
-description: "Shopping for a man who says he doesn't want anything? Here are 100+ Christmas gift ideas for husbands, dads, boyfriends, and brothers — by budget and by personality."
+description: "Looking for Christmas gifts for men? Here are 100+ ideas for husbands, dads, boyfriends, and brothers — organized by budget, relationship, and personality."
 pubDate: 2026-11-23
 tags: ["gift guides", "gift ideas", "holidays"]
 heroImage: /images/blog/christmas-gifts-for-men/heroimage.webp
 ---
 
-Every year, around the second week of December, my wife and I have the same conversation about her father. He's a man of few words, few wants, and a deep, unspoken discomfort with being the center of anyone's attention. When we ask what he'd like for Christmas, he says, "Oh, nothing. Don't spend your money on me." And he means it. Which is exactly why buying him a gift is so hard — and exactly why, for six years running, he's ended up with a sweater in a color he doesn't wear and a book he never opens.
+**Short answer: the best Christmas gifts for men are the ones that prove you've been paying attention — the upgrade to something he already uses, the specific bottle of whiskey he mentioned, the weekend away he's been hinting at, or a handwritten note about why you chose this for him.** The price matters less than the specificity. And if you're shopping for a husband or boyfriend, the categories shift meaningfully from what works for a dad or a brother.
 
-Men are notoriously difficult to shop for, and it's not because they don't want things. It's that they don't articulate what they want, and most of them don't maintain a wishlist, and the default gift categories for men — ties, tools, whiskey, tech gadgets — are chosen by marketers who are guessing too. The result is a predictable loop of forgettable gifts that end up in a drawer.
+Below are 100+ specific Christmas gift ideas for men, organized by budget, by relationship — husband, dad, boyfriend, brother — and by personality, plus the coordination framework that turns a scattered pile of gifts into something he'll actually remember.
 
-This post is the version of that list I wish someone had handed me a decade ago. It's 100+ Christmas gift ideas for men, organized by budget, by personality, and by relationship (husband, dad, boyfriend, brother). It's also a strategy for cracking the specific nut of a man who claims he doesn't want anything — because there's a method to it, and it's not guessing harder.
+## Quick Picks: The Best Christmas Gifts for Men
 
-If you're shopping for a specific occasion, my post on [gift ideas for your partner](/blog/gift-ideas-for-your-partner/) covers husbands and boyfriends in more depth, and my [gift ideas for siblings](/blog/gift-ideas-for-siblings/) covers the brother angle. If you're shopping for the guy who truly has everything, my post on [hard-to-shop-for gift ideas](/blog/hard-to-shop-for-gift-ideas/) is the full playbook.
+Ten options that work for almost any man, organized by budget and relationship.
 
-## Quick Picks: If You Only Read One Section
-
-Ten gifts that work for almost any man, organized by budget.
-
-| Budget     | Gift                                                      |
-| ---------- | --------------------------------------------------------- |
-| Under $25  | A bag of really good coffee from a local roaster          |
-| Under $25  | A high-quality wool beanie or a good pair of gloves       |
-| Under $25  | A book by an author he actually follows                   |
-| Under $50  | A really good chef's knife — even if he doesn't cook much |
-| Under $50  | A portable charger for his bag or car                     |
-| Under $50  | A leather wallet or card holder                           |
-| Under $100 | A nice pair of headphones                                 |
-| Under $100 | A bottle of whiskey or wine he'd actually drink           |
-| Over $100  | A weekend away, or a contribution toward a trip           |
-| Any budget | A handwritten note about why you chose this for him       |
+| Budget     | Gift                                                      | Best for           |
+| ---------- | --------------------------------------------------------- | ------------------ |
+| Under $25  | A bag of really good coffee from a local roaster          | Almost anyone      |
+| Under $25  | A high-quality wool beanie or a good pair of gloves       | Almost anyone      |
+| Under $25  | A book by an author he actually follows                   | Almost anyone      |
+| Under $50  | A really good chef's knife — even if he doesn't cook much | Almost anyone      |
+| Under $50  | A portable charger for his bag or car                     | Almost anyone      |
+| Under $50  | A leather wallet or card holder                           | Almost anyone      |
+| Under $100 | A nice pair of headphones                                 | Almost anyone      |
+| Under $100 | A bottle of whiskey or wine he'd actually drink           | Almost anyone      |
+| Over $100  | A weekend away, or a contribution toward a trip           | Husband, boyfriend |
+| Any budget | A handwritten note about why you chose this for him       | Almost anyone      |
 
 The note matters more than most people realize — especially for men who resist receiving.
 
-## Why Men Are So Hard to Shop For
+## Why Christmas Gifts for Men Are So Hard
 
-Before the ideas, the diagnosis. There are four specific reasons this category is harder than it looks.
+Every year, around the second week of December, my wife and I have the same conversation about her father. He's a man of few words, few wants, and a deep, unspoken discomfort with being the center of anyone's attention. When we ask what he'd like for Christmas, he says, "Oh, nothing. Don't spend your money on me." And he means it. Which is exactly why buying him a gift is so hard — and exactly why, for six years running, he's ended up with a sweater in a color he doesn't wear and a book he never opens.
 
-**The performance of indifference.** Many men have been socialized to say "I don't need anything" and mean it, or to feel embarrassed about wanting something specific. This creates a strange dynamic where you're shopping for someone who's actively resisting being shopped for.
+Men are notoriously difficult to shop for, and it's not because they don't want things. It's that they don't articulate what they want, most of them don't maintain a wishlist, and the default gift categories for men — ties, tools, whiskey, tech gadgets — are chosen by marketers who are guessing too.
+
+There are four specific reasons this category is harder than it looks.
+
+**The performance of indifference.** Many men have been socialized to say "I don't need anything" and mean it, or to feel embarrassed about wanting something specific.
 
 **The narrow default categories.** Marketed gifts for men cluster around a small set of categories — tech, tools, grooming, whiskey, sports. If the man you're shopping for doesn't fit any of those, the default market has nothing for him.
 
-**The lack of a wishlist.** Most men don't maintain wishlists. Ask for one and you'll often get a shrug. Which means you're doing reconnaissance work that most people in this category skip.
+**The lack of a wishlist.** Most men don't maintain wishlists. Ask for one and you'll often get a shrug.
 
-**The specificity gap.** When a man does want something, he usually wants a specific version of it — a specific model of headphones, a specific bottle of whiskey, a specific type of tool. The wrong version is worse than no gift, because now he has a version he doesn't want and has to pretend to like it.
+**The specificity gap.** When a man does want something, he usually wants a specific version of it — a specific model of headphones, a specific bottle of whiskey, a specific type of tool. The wrong version is worse than no gift.
 
-The fix for all four is the same: pay attention, be specific, and give him a way to tell you what he wants without feeling like he's asking. That last piece is where a wishlist — even one you build together — earns its keep.
-
-## Christmas Gifts for Men Under $25
-
-Small gifts that land because they're specific. This is where the best gifts for men usually live.
-
-1. **A bag of really good coffee from a local roaster** — a bag he'd actually drink, not a novelty flavor
-2. A bar of artisan chocolate — the kind with the cacao percentage on the wrapper
-3. A really good pair of wool socks — the thick, warm kind for winter
-4. A high-quality beanie
-5. A pair of leather gloves
-6. A nice hand cream — especially for a man who works with his hands
-7. A set of nice pens
-8. A really good notebook
-9. A leather keychain
-10. A wallet or card holder
-11. A small knife or multitool
-12. A nice thermos or travel mug
-13. A book by an author he actually follows
-14. A subscription to a magazine he'd read
-15. A gift card to a coffee shop he goes to regularly
-16. A good beard oil or grooming product he'd actually use
-17. A pair of wireless earbuds (the basic kind)
-18. A leather bracelet or watch band
-19. A flask for whiskey
-20. A nice set of coasters
-21. A Bluetooth speaker for the shower or shop
-22. A small desk organizer
-23. A good phone stand for his car
-24. A leather-bound journal
-25. A bar of craft soap — the kind that doesn't smell like a mall
-
-## Christmas Gifts for Men Under $50
-
-The sweet spot for most Christmas gifts. Enough to feel significant, small enough that it doesn't create obligation.
-
-26. A really good chef's knife — even if he doesn't cook much
-27. A cast iron skillet — the 10-inch workhorse
-28. A portable phone charger
-29. A pair of wireless earbuds
-30. A nice travel mug or thermos
-31. A leather wallet or card holder
-32. A set of good kitchen knives
-33. A nice desk chair or a lumbar pillow
-34. A box of good chocolates
-35. A leather dopp kit for travel
-36. A nice set of whiskey glasses
-37. A nice bottle of whiskey or bourbon
-38. A good book by an author he follows
-39. A subscription to a streaming service he'd use
-40. A really good pillow
-41. A pair of nice leather gloves
-42. A wool scarf in a color he'd actually wear
-43. A nice belt
-44. A pair of high-quality dress socks
-45. A small Bluetooth speaker
-46. A nice chess set or a small strategy game
-47. A good flashlight or headlamp
-48. A multi-tool
-49. A nice coffee setup — a Chemex, a V60, or a gooseneck kettle
-50. A leather journal and a good pen as a set
-
-## Christmas Gifts for Men Under $100
-
-The range for a significant present. Enough that it feels like a real gift.
-
-51. A really nice pair of headphones
-52. A good camera or a lens accessory
-53. A mechanical keyboard
-54. A nice piece of leather goods — a bag, a wallet, a briefcase
-55. A high-quality chef's knife
-56. A really good cast iron or enameled Dutch oven
-57. A bottle of really good whiskey, scotch, or wine
-58. A nice watch
-59. A set of good whiskey glasses and a decanter
-60. A really nice shirt or sweater
-61. A pair of good shoes
-62. A fitness tracker or smartwatch
-63. A subscription box in his area of interest
-64. A nice set of tools
-65. A piece of original art
-66. A really good wallet
-67. A nice desk accessory — a pen holder, a small sculpture
-68. A good travel bag
-69. A contribution toward a trip he's planning
-70. A gift certificate to a restaurant he's wanted to try
-
-## Christmas Gifts for Men Over $100
-
-For the milestone, the year you want to do something significant, or the man who's genuinely hard to buy for.
-
-71. A really nice watch
-72. A high-quality piece of luggage
-73. A piece of furniture for his home
-74. A weekend away
-75. A concert or sporting event ticket
-76. A class in something he's wanted to learn
-77. A significant piece of art
-78. A high-quality camera
-79. A musical instrument
-80. A spa weekend or a professional massage
-81. A contribution toward a trip
-82. A really good set of cookware
-83. A nice piece of leather goods — a bag, a briefcase, a wallet
-84. A subscription to something he's wanted but wouldn't buy
-85. A piece of equipment for a hobby he's serious about
+The fix for all four is the same: pay attention, be specific, and give him a way to tell you what he wants without feeling like he's asking.
 
 ## Christmas Gifts for Husbands
 
-Husbands are the highest-stakes category, and the gift should reflect the intimacy of the relationship.
+The highest-stakes category. If you're shopping for your husband, the gift should reflect the intimacy of the relationship — which means it should be specific to him, not generic.
 
-86. **A weekend away** — the classic for a reason, because time together is the gift
-87. A contribution toward a trip you'll take together
-88. A really nice watch or piece of jewelry
-89. A piece of art for your home together
-90. A class or experience you'll do together
-91. A really good piece of leather goods — a bag, a wallet, a briefcase
-92. A high-quality set of tools
-93. A subscription box in his area of interest
-94. A handwritten letter about what he means to you
-95. A photo book of your years together
+### Christmas Gift Ideas for Husband Under $25
+
+1. **A bag of really good coffee from a local roaster** — a bag he'd actually drink
+2. A really good pair of wool socks — the thick, warm kind
+3. A high-quality beanie
+4. A pair of leather gloves
+5. A set of nice pens
+6. A book by an author he actually follows
+7. A leather keychain
+8. A small knife or multitool
+9. A nice thermos or travel mug
+10. A leather-bound journal
+
+### Christmas Gift Ideas for Husband Under $50
+
+11. A really good chef's knife
+12. A cast iron skillet — the 10-inch workhorse
+13. A portable phone charger
+14. A pair of wireless earbuds
+15. A nice travel mug or thermos
+16. A leather wallet or card holder
+17. A nice set of whiskey glasses
+18. A nice bottle of whiskey or bourbon
+19. A really good pillow
+20. A leather journal and a good pen as a set
+
+### Christmas Gift Ideas for Husband Under $100
+
+21. A really nice pair of headphones
+22. A mechanical keyboard
+23. A nice piece of leather goods — a bag, a wallet, a briefcase
+24. A high-quality chef's knife
+25. A bottle of really good whiskey, scotch, or wine
+26. A nice watch
+27. A set of good whiskey glasses and a decanter
+28. A really nice shirt or sweater
+29. A pair of good shoes
+30. A fitness tracker or smartwatch
+
+### Christmas Gift Ideas for Husband Over $100
+
+31. **A weekend away** — the classic for a reason, because time together is the gift
+32. A contribution toward a trip you'll take together
+33. A really nice watch or piece of jewelry
+34. A piece of art for your home together
+35. A class or experience you'll do together
+36. A really good piece of leather goods — a bag, a wallet, a briefcase
+37. A high-quality set of tools
+38. A subscription to something he's wanted but wouldn't buy
+39. A photo book of your years together
+40. A handwritten letter about what he means to you
 
 For the deeper framework on partner gifts, my post on [gift ideas for your partner](/blog/gift-ideas-for-your-partner/) has 100+ more ideas organized by personality type.
-
-## Christmas Gifts for Dads
-
-Dads are the hardest to buy for precisely because they're the least likely to ask. Here are the categories that work.
-
-96. **A really good pair of slippers** — especially for a dad who lives in them
-97. A book by an author he follows
-98. A really good bottle of whiskey or wine
-99. A nice set of tools
-100.  A really good chef's knife
-101.  A subscription to a magazine he'd read
-102.  A really good pair of gloves
-103.  A gift certificate to a restaurant he's wanted to try
-104.  A nice wallet or card holder
-105.  A book of notes from the family
-
-For a much larger pool of Father's Day-specific ideas that apply here too, my post on [Father's Day gifts](/blog/fathers-day-gift-surprise/) has 100+.
 
 ## Christmas Gifts for Boyfriends
 
 The boyfriend category is looser than the husband category — less formal, often more playful, and usually more budget-conscious.
 
-106. **A nice piece of jewelry** — a chain, a ring, a bracelet
-107. A really good hoodie or sweatshirt
-108. A nice wallet
-109. A book he's mentioned
-110. A gift card to a restaurant he loves
-111. A concert ticket for a band he follows
-112. A really good pair of sneakers
-113. A subscription to something he'd use
-114. A piece of art or a poster he'd hang
-115. A nice set of gaming accessories
+41. **A nice piece of jewelry** — a chain, a ring, a bracelet
+42. A really good hoodie or sweatshirt
+43. A nice wallet
+44. A book he's mentioned
+45. A gift card to a restaurant he loves
+46. A concert ticket for a band he follows
+47. A really good pair of sneakers
+48. A subscription to something he'd use
+49. A piece of art or a poster he'd hang
+50. A nice set of gaming accessories
+
+## Christmas Gifts for Dads
+
+Dads are the hardest to buy for precisely because they're the least likely to ask. Here are the categories that work.
+
+51. **A really good pair of slippers** — especially for a dad who lives in them
+52. A book by an author he follows
+53. A really good bottle of whiskey or wine
+54. A nice set of tools
+55. A really good chef's knife
+56. A subscription to a magazine he'd read
+57. A really good pair of gloves
+58. A gift certificate to a restaurant he's wanted to try
+59. A nice wallet or card holder
+60. A book of notes from the family
+
+For a much larger pool of father-specific ideas, my post on [Father's Day gifts](/blog/fathers-day-gift-surprise/) has 100+ that apply here too.
 
 ## Christmas Gifts for Brothers
 
-Siblings have a different dynamic — looser, less obligatory, and often more playful. Here's the framework.
+Siblings have a different dynamic — looser, less obligatory, and often more playful.
 
-116. **A really good pair of wool socks** — the ones that solve a problem he's mentioned
-117. A book you loved and want to pass along
-118. A nice piece of tech — headphones, a speaker, a charger
-119. A really good bottle of whiskey
-120. A nice piece of art
-121. A subscription box in his area of interest
-122. A good wallet or card holder
-123. A really good pair of gloves
-124. A concert ticket for a band you'd both see
-125. A shared experience — a trip, a class, a weekend
+61. **A really good pair of wool socks** — the ones that solve a problem he's mentioned
+62. A book you loved and want to pass along
+63. A nice piece of tech — headphones, a speaker, a charger
+64. A really good bottle of whiskey
+65. A nice piece of art
+66. A subscription box in his area of interest
+67. A good wallet or card holder
+68. A really good pair of gloves
+69. A concert ticket for a band you'd both see
+70. A shared experience — a trip, a class, a weekend
 
 My post on [gift ideas for siblings](/blog/gift-ideas-for-siblings/) has 100+ more ideas specifically for the brother dynamic.
+
+## Christmas Gifts for Men Under $25
+
+Small gifts that land because they're specific. This is where the best gifts for men usually live.
+
+71. A bag of really good coffee from a local roaster
+72. A bar of artisan chocolate
+73. A really good pair of wool socks
+74. A high-quality beanie
+75. A pair of leather gloves
+76. A nice hand cream — especially for a man who works with his hands
+77. A set of nice pens
+78. A really good notebook
+79. A leather keychain
+80. A wallet or card holder
+
+## Christmas Gifts for Men Under $50
+
+The sweet spot for most Christmas gifts. Enough to feel significant, small enough that it doesn't create obligation.
+
+81. A really good chef's knife
+82. A cast iron skillet
+83. A portable phone charger
+84. A pair of wireless earbuds
+85. A nice travel mug or thermos
+86. A leather wallet or card holder
+87. A set of good kitchen knives
+88. A box of good chocolates
+89. A leather dopp kit for travel
+90. A nice set of whiskey glasses
+
+## Christmas Gifts for Men Under $100
+
+The range for a significant present. Enough that it feels like a real gift.
+
+91. A really nice pair of headphones
+92. A good camera or a lens accessory
+93. A mechanical keyboard
+94. A nice piece of leather goods — a bag, a wallet, a briefcase
+95. A high-quality chef's knife
+96. A really good cast iron or enameled Dutch oven
+97. A bottle of really good whiskey, scotch, or wine
+98. A nice watch
+99. A set of good whiskey glasses and a decanter
+100.  A really nice shirt or sweater
 
 ## Gifts for Men by Personality
 
@@ -260,15 +241,15 @@ This is the man described at the top of this post. Here's what works.
 
 **Do the reconnaissance.** Talk to his partner, his friends, his siblings. What's he complained about lately? What's he mentioned wanting? What's the thing he'd never buy for himself? Those answers are the gift.
 
-**Buy the upgrade, not the thing.** He's been living with the cheap version. A really good version of something he already uses lands harder than a new category. A really good pair of socks. A really good wallet. A really good flashlight. The upgrade to something he has tells him you've been paying attention.
+**Buy the upgrade, not the thing.** He's been living with the cheap version. A really good version of something he already uses lands harder than a new category.
 
-**Buy the experience, not the object.** He's resistant to receiving, so give him something he can't refuse — a nice dinner, a weekend away, a class, a concert ticket. The memory of the experience is easier for him to accept than a physical object.
+**Buy the experience, not the object.** He's resistant to receiving, so give him something he can't refuse — a nice dinner, a weekend away, a class, a concert ticket.
 
-**Buy the consumable.** A really good bottle of whiskey. A nice bag of coffee. A box of chocolates. These get used and disappear, which is easier for someone who's uncomfortable with stuff.
+**Buy the consumable.** A really good bottle of whiskey. A nice bag of coffee. A box of chocolates.
 
-**Buy the gift card to a place he actually shops.** Not a generic prepaid card. A specific card to a bookstore he loves, a hardware store he frequents, a coffee shop he goes to every morning. A specific card says "I know you," a generic card says "I gave up."
+**Buy the gift card to a place he actually shops.** A specific card to a bookstore he loves, a hardware store he frequents, a coffee shop he goes to every morning.
 
-**Give him a wishlist you built together.** This is the trick that finally cracked my father-in-law. Ask him what he'd want if he could have anything, and write it down. Ask his friends what they've heard him mention. Build a list. Then share it with the family. My post on [how to make a wishlist for someone else](/blog/how-to-make-a-wishlist-for-someone-else/) covers the full method, and it's the most useful thing I've ever written about hard-to-shop-for people.
+**Give him a wishlist you built together.** Ask him what he'd want if he could have anything, and write it down. Ask his friends what they've heard him mention. Build a list. Then share it with the family. My post on [how to make a wishlist for someone else](/blog/how-to-make-a-wishlist-for-someone-else/) covers the full method.
 
 ## The Coordination Problem
 
@@ -294,17 +275,14 @@ Later that day, my wife told me he'd said to her: "I didn't know anyone paid tha
 
 ## FAQ: Christmas Gifts for Men
 
-**What do you get a man who says he doesn't want anything?**
-Do the reconnaissance. Talk to his friends, his partner, his siblings. Buy the upgrade to something he already uses. Buy a consumable. Buy an experience. Build a wishlist on his behalf. My post on [hard-to-shop-for gift ideas](/blog/hard-to-shop-for-gift-ideas/) has the full playbook.
-
 **What's a good Christmas gift for a husband?**
 Something specific to him. A weekend away, a piece of jewelry, a really good watch, a subscription box in his area of interest, or a handwritten letter about what he means to you. My post on [gift ideas for your partner](/blog/gift-ideas-for-your-partner/) has 100+ ideas organized by personality type.
 
+**What's a good Christmas gift for a boyfriend?**
+Something that reflects where the relationship is. A piece of jewelry, a really good hoodie, a nice wallet, a concert ticket, or a shared experience. Keep it playful and specific.
+
 **What's a good Christmas gift for a dad?**
 A really good pair of slippers, a book by an author he follows, a really good bottle of whiskey, a nice set of tools, or a book of notes from the family. My post on [Father's Day gifts](/blog/fathers-day-gift-surprise/) has 100+ options that apply here too.
-
-**What's a good Christmas gift for a boyfriend?**
-Something that reflects where the relationship is. A piece of jewelry, a really good hoodie, a nice wallet, a concert ticket, or a shared experience. My post on [gift ideas for your partner](/blog/gift-ideas-for-your-partner/) covers the full range.
 
 **What's a good Christmas gift for a brother?**
 A really good pair of wool socks, a book you loved, a nice piece of tech, a really good bottle of whiskey, or a shared experience. My post on [gift ideas for siblings](/blog/gift-ideas-for-siblings/) has 100+ more.
@@ -318,6 +296,9 @@ A really good chef's knife, a portable phone charger, a nice wallet, a leather d
 **What's a good Christmas gift for a man under $100?**
 A pair of really good headphones, a nice watch, a set of good kitchen knives, a subscription box, or a nice piece of leather goods.
 
+**What do you get a man who says he doesn't want anything?**
+Do the reconnaissance. Talk to his friends, his partner, his siblings. Buy the upgrade to something he already uses. Buy a consumable. Buy an experience. Build a wishlist on his behalf. My post on [hard-to-shop-for gift ideas](/blog/hard-to-shop-for-gift-ideas/) has the full playbook.
+
 **Should I buy a gift card for a man?**
 Yes, if it's specific. A card to a bookstore he actually shops at, a hardware store he frequents, a restaurant he loves, or a coffee shop he goes to every morning. A specific card says "I know you." A generic card says "I gave up." My post on [whether gift cards are lazy](/blog/are-gift-cards-lazy/) covers the distinction.
 
@@ -329,7 +310,7 @@ Meals, a cleaning service, a really good robe, a coffee shop gift card with a no
 
 ## The Bottom Line
 
-Gifts for men are hard for reasons that have nothing to do with men not wanting things. It's that they don't ask, they don't articulate, and the default gift market has a narrow set of categories that don't fit most actual men.
+Christmas gifts for men are hard for reasons that have nothing to do with men not wanting things. It's that they don't ask, they don't articulate, and the default gift market has a narrow set of categories that don't fit most actual men.
 
 The fix is simple. Pay attention. Ask the people who know him. Buy the upgrade to something he already uses, not a new category. Buy the experience he can't refuse. Buy the consumable. And if you're coordinating with a group — which you often are — use a system that prevents duplicates and keeps the surprise intact.
 
@@ -339,4 +320,4 @@ That's the whole thing. Not the object. The attention.
 
 ---
 
-_Ready to coordinate Christmas gifts for the men in your life without the group chat chaos? Giftly Lists lets you build a shared list, share it with everyone who's contributing, and keep every reservation hidden — so nobody duplicates and every gift is still a surprise. Free on iOS for up to 3 lists. [Download on the App Store](https://apps.apple.com/us/app/giftly-lists-shared-lists/id6779746364) and make this the year the sweaters finally stop._
+_Ready to coordinate Christmas gifts for the men in your life without the group chat chaos? Giftly Lists lets you build a shared list, share it with everyone who's contributing, and keep every reservation hidden — so nobody duplicates and every gift is still a surprise. Free on iOS for up to 3 lists. [Download the App Store](https://apps.apple.com/us/app/giftly-lists-shared-lists/id6779746364) and make this the year the sweaters finally stop._
